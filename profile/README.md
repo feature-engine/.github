@@ -11,10 +11,27 @@
   </a>
 </p>
 
-My name is Sole, the leading instructor at [**Train in Data**](https://www.trainindata.com/) and the maintainer of [**Feature-engine**](https://github.com/feature-engine/feature_engine), 
-and together with a group of passionate data scientists and software developers, we maintain and expand the functionality of this Python library for feature engineering 
-and feature selection for machine learning and its documentation, so you can better prepare your data to craft more powerful and interpretable 
-machine learning models.
+Hi, I'm Sole 👋 I'm the maintainer of [**Feature-engine**](https://github.com/feature-engine/feature_engine) and the leading instructor at [**Train in Data**](https://www.trainindata.com/).
+
+## What is Feature-engine?
+
+Feature-engine is an open-source Python library to engineer and select features for machine learning. Its transformers learn parameters from the data with `fit()` and then transform the data with `transform()`, just like scikit-learn, so you can use them within a scikit-learn pipeline, cross-validation or hyperparameter search.
+
+Feature-engine is designed to work with dataframes: a dataframe comes in, and a dataframe comes out. You select the variables to transform within each transformer, so you can easily apply different methods to different groups of variables.
+
+| What you can do | Some of the supported methods |
+|---|---|
+| [**Impute missing data**](https://feature-engine.trainindata.com/en/latest/user_guide/imputation/index.html) | Mean, median, arbitrary value, random sample, missing indicators |
+| [**Encode categorical variables**](https://feature-engine.trainindata.com/en/latest/user_guide/encoding/index.html) | One hot, ordinal, count, target mean, weight of evidence, rare label grouping |
+| [**Discretize variables**](https://feature-engine.trainindata.com/en/latest/user_guide/discretisation/index.html) | Equal width, equal frequency, geometric width, decision trees |
+| [**Transform variables**](https://feature-engine.trainindata.com/en/latest/user_guide/transformation/index.html) | Logarithm, power, Box-Cox, Yeo-Johnson |
+| [**Handle outliers**](https://feature-engine.trainindata.com/en/latest/user_guide/outliers/index.html) | Capping, winsorization, trimming |
+| [**Create features**](https://feature-engine.trainindata.com/en/latest/user_guide/creation/index.html) | Mathematical combinations, cyclical features, decision trees, dates, text, lags and windows |
+| [**Select features**](https://feature-engine.trainindata.com/en/latest/user_guide/selection/index.html) | Correlation, PSI, information value, MRMR, feature shuffling, recursive elimination and addition |
+
+Find all the methods in the [**documentation**](https://feature-engine.trainindata.com).
+
+## Train in Data
 
 At [**Train in Data**](https://www.trainindata.com/), we create intermediate and advanced online courses on machine learning, data science and AI software development, to help you boost
 your data science skills and leverage the power of this and other popular Python libraries, to create faster and robust machine learning pipelines. 
@@ -71,7 +88,7 @@ Follow us on social media or through our website to be up to date with our lates
 
 <br/>  
 
-![Profile views counter](https://komarev.com/ghpvc/?username=feature0engine&style=flat-square)  
+![Profile views counter](https://komarev.com/ghpvc/?username=feature-engine&style=flat-square)  
   
 <br/>
 
