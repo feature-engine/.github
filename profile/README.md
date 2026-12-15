@@ -32,6 +32,8 @@ Check out the courses that we teach.
 | [**Feature engineering for machine learning**](https://www.trainindata.com/p/feature-engineering-for-machine-learning) |  Learn to create new features, impute missing data, encode categorical variables, transform and discretize features and much more. |
 | [**Feature selection for machine learning**](https://www.trainindata.com/p/feature-selection-for-machine-learning) |  Learn to select features using wrapper, filter, embedded and hybrid methods, and build simpler and reliable models. |
 | [**Master Hyperparameter Optimization for Tabular Learning**](https://www.trainindata.com/p/master-hyperparameter-optimization-for-tabular-learning) |  Learn about grid and random search, Bayesian Optimization, Multi-fidelity models, Optuna, Hyperopt, Scikit-Optimize and more. |
+| [**Master Tree Ensemble Models**](https://www.trainindata.com/p/master-tree-ensemble-models) |  Learn how decision trees, random forests, AdaBoost and gradient boosting work, and get the most out of XGBoost, LightGBM and CatBoost. |
+| [**Stacking of Machine Learning Models**](https://www.trainindata.com/p/stacking-machine-learning-models) |  Learn to combine models with voting, averaging, weighting and stacking, evaluate ensembles without data leakage, and use AutoGluon with confidence. |
 | [**Machine learning with imbalanced data**](https://www.trainindata.com/p/machine-learning-with-imbalanced-data) |  Learn about under- and over-sampling, ensemble and cost-sensitive methods and improve the performance of models trained on imbalanced data. |
 | [**Feature engineering for time series forecasting**](https://www.trainindata.com/p/feature-engineering-for-forecasting) |  Learn to create lag and window features, impute data in time series, encode categorical variables and much more, specifically for forecasting. |
 | [**Forecasting with Machine Learning**](https://www.trainindata.com/p/forecasting-with-machine-learning) |  Learn to perform time series forecasting with machine learning models like linear regression, random forests and xgboost. |
@@ -49,15 +51,6 @@ Find out more about machine learning through our books, and have the code at you
 | [**Feature selection in machine learning, second edition**](https://www.trainindata.com/p/feature-selection-in-machine-learning-book) |  Over 20 methods to select the most predictive features and build simpler, faster, and more reliable machine learning models. |
 | [**Imbalanced Data: Myths, Mistakes and Modern Solutions**](https://www.trainindata.com/p/imbalanced-data-myths-mistakes-solutions-book) |  A critical look at class imbalance, moving beyond SMOTE and default thresholds toward cost-sensitive learning, proper threshold tuning, and evaluation metrics that reflect real-world requirements. |
 
-## Open-source
-
-The open-source libraries I contribute to.
-
-| Library | About |
-|---|---|
-| [**Feature-engine**](https://github.com/feature-engine/feature_engine) | Multiple transformers for missing data imputation, categorical encoding, variable transformation and discretization, feature creation and more. |
-
-
 ## Our contributors
 
 Feature-engine is built and maintained by [**Soledad Galli**](https://de.linkedin.com/in/soledad-galli) together with a growing community of open-source contributors. Get to know everyone who's helped shape it:
@@ -72,7 +65,6 @@ Follow us on social media or through our website to be up to date with our lates
 |---|---|
 | [Train in Data](https://www.trainindata.com/) | Enroll in our courses and books |
 | [LinkedIn](https://linkedin.com/in/soledad-galli) | I talk about data science, machine learning and how to become a data scientist. |
-| [BlueSky](https://bsky.app/profile/solegalli.bsky.social) | I post about data science, machine learning and how to become a data scientist.|
 | [Newsletter](https://tech.trainindata.com/) | I talk about data science, machine learning and how to become a data scientist. |
 | [Blog](https://www.blog.trainindata.com/) | I write about data science, machine learning, feature engineering and selection and more. |
 
